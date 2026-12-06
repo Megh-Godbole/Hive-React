@@ -34,3 +34,6 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# Local Expo Go simulator app
+Expo-Go-2.32.18.tar.app/
